@@ -1,0 +1,95 @@
+/* styles.css - Pastel Bloom Theme */
+
+/* Global Reset and Typography */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background-color: #fcf9f9; /* Near-white background */
+    color: #333; /* Dark text for readability */
+}
+
+/* Header and Navigation Styling (Pastel Colors) */
+.navbar {
+    background-color: #a8dadc; /* Soft Cyan/Aqua Pastel */
+    overflow: hidden;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.navbar ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+}
+
+.navbar li a {
+    display: block;
+    color: #333; /* Darker text for contrast on light background */
+    text-align: center;
+    padding: 14px 25px; /* Box Model: Padding */
+    text-decoration: none;
+    transition: background-color 0.3s;
+    font-weight: bold;
+}
+
+/* Hover Effect for Navigation Links (Requirement 4, 7) */
+.navbar li a:hover {
+    background-color: #6d939e; /* Muted, slightly darker pastel on hover */
+    color: white;
+}
+
+/* Active Link Highlighting (Requirement 4) */
+/* Soft Pink Pastel for the active link */
+.navbar li a.active {
+    background-color: #ffb3c1; /* Soft Pink Pastel */
+    color: #333;
+}
+
+/* Main Content Area Styling */
+.container {
+    max-width: 960px;
+    margin: 30px auto; /* Box Model: Margin */
+    padding: 25px; /* Box Model: Padding */
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05); /* Soft shadow */
+}
+
+h1, h2 {
+    color: #457b9d; /* A slightly deeper, but still soft blue */
+    border-bottom: 1px solid #e0e0e0;
+    padding-bottom: 8px;
+}
+
+/* Image Styling */
+.main-image {
+    width: 100%;
+    height: auto;
+    max-height: 600px;
+    object-fit: cover;
+    margin-bottom: 25px;
+    border-radius: 8px;
+    border: 3px solid #f4f1f1; /* Box Model: Border */
+}
+
+/* Placeholder/Service Box Styling (Pastel Accent) */
+.service-box {
+    border: 1px solid #c2e0c2; /* Very light green border */
+    padding: 15px;
+    margin: 15px 0;
+    border-radius: 8px;
+    background-color: #e6f2f0; /* Very light green-blue background */
+}
+
+/* Footer Styling */
+.footer {
+    text-align: center;
+    padding: 15px;
+    background-color: #457b9d; /* Same soft blue as headings */
+    color: white;
+    margin-top: 40px;
+    /* Removed fixed position for better content flow on short pages */
+}
